@@ -167,7 +167,3 @@ A utilização do Power BI complementou o projeto, proporcionando uma apresenta�
 **Vitor Bordin**
 
 - Graduado em Tecnologia em Banco de Dados.
-- Concluindo Pós-graduação em Tecnologia para Negócios: AI, Data Science e Big Data.
-- Interesse nas áreas de Ciência de Dados, Business Intelligence e Análise de Dados.
-
-**Projeto acadêmico desenvolvido em 2026.**
